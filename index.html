@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome</title>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F3LEC2EK4M"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-F3LEC2EK4M');
+</script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #ff4d8d, #6a00ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+}
+
+img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #00e0ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:hover {
+  box-shadow: 0 0 15px rgba(0,224,255,0.8);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="https://www.image2url.com/r2/default/images/1776863544245-52c470dd-1ab5-4223-992e-7c05dca6e48a.jpg">
+
+<button onclick="goLink()">Continue</button>
+
+</div>
+
+<script>
+function goLink() {
+  // tracking klik
+  gtag('event', 'click', {
+    event_category: 'button',
+    event_label: 'continue_click'
+  });
+
+  // redirect manual (user klik)
+  setTimeout(function(){
+    window.location.href = "https://trustedoffers.pro/a/VOq71FPNgQSJqnN";
+  }, 300);
+}
+</script>
+
+</body>
+</html>
